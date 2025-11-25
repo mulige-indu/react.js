@@ -1,0 +1,54 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "Java",
+      "trainer": [
+        "pavan sir ,",
+        " prem sir"
+      ],
+      "subjects": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "fees": "26000",
+      "Duraction": "6 months",
+      "location": "Punjagutta",
+      "image": "https://www.fullstackgurupune.com/storage/blog_icons/3a4b5e6c9a4a040c48ea39732d663257.jpeg"
+    },
+    {
+      "id": "5eea",
+      "title": "",
+      "trainer": "PREM",
+      "subjects": [],
+      "fees": "54657",
+      "Duraction": "356767",
+      "location": "",
+      "image": ""
+    },
+    {
+      "id": "b564",
+      "title": "tydjytdjtydfk",
+      "trainer": "PREM",
+      "subjects": [
+        "P",
+        "R",
+        "E",
+        "M",
+        "CSS"
+      ],
+      "fees": "56576",
+      "Duraction": "tytyu",
+      "location": "",
+      "image": ""
+    }
+  ],
+  "addtocart": [
+    {
+      "id": "b564",
+      "title": "tydjytdjtydfk",
+      "image": ""
+    }
+  ]
+}

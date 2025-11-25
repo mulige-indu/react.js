@@ -1,0 +1,67 @@
+#s1{
+    padding: 20px;
+    border: 2px solid;
+    height: 600px;
+    width: 900px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+#a1{
+    /* border: 2px solid red ; */
+    background-color: blueviolet;
+    height: 580px;
+    width: 300px;
+    border-radius: 10px;
+    padding: 20px;
+}
+#a2{
+    /* border: 2px solid red ; */
+    height: 580px;
+    width: 500px;
+    padding: 20px;
+}
+.d1{
+    border: 2px solid  antiquewhite;
+   height: 15px;
+   width: 30px;
+   border-radius: 50px;
+   text-align: center;
+   color: antiquewhite;
+}
+td{
+    color: antiquewhite;
+}
+.c1{
+color: rgb(203, 76, 76);
+}
+#d2{
+    color: rgb(203, 76, 76);
+    height: 40px;
+    width: 450px;
+    border-radius: 10px;
+}
+#d3{
+    color: rgb(203, 76, 76);
+    height: 40px;
+    width: 450px;
+    border-radius: 10px;
+}
+#d4{
+    color: rgb(203, 76, 76);
+    height: 40px;
+    width: 450px;
+    border-radius: 10px;
+}
+button{
+    background-color: indigo;
+    height: 40px;
+    width: 100px;
+    color: white;
+}
+#d5{
+    padding: 170px;
+display: flex;
+    justify-content: right;
+    align-items: right;
+}

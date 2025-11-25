@@ -1,0 +1,33 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container{
+  height: 500px;
+  width: 90vw;
+  margin: 50px auto;
+  display: flex;
+}
+.card{
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  flex-grow: 0.5;
+  margin: 0px 3px;
+  border-radius: 20px;
+  object-fit: cover;
+  position: relative;
+}
+.active{
+  /* flex: 5; */
+  flex-grow: 5;
+  transition: all 0.7s;
+}
+h1{
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+}

@@ -1,0 +1,14 @@
+{
+    "courses":[
+        {
+            "id":"1",
+            "title":"Java Full Stack",
+            "trainers":["Pavan sir","prem sir"],
+            "subjects":["HTML","CSS","JS"],
+            "fees":30000,
+            "duration":"6 months",
+            "location":"Punjagutta",
+            "ima_url":"https://tse1.mm.bing.net/th/id/OIP.fU4yhJq-vbvi3wa7h-zJ0QHaEI?pid=Api&P=0&h=180"
+        }
+    ]
+}

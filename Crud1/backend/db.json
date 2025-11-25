@@ -1,0 +1,57 @@
+{
+  "details": [
+    {
+      "id": "1",
+      "Name": "indu",
+      "Email": "indu@gmail.com",
+      "Password": "indu123",
+      "Address": "Malakpet",
+      "Contact": "7675900428"
+    },
+    {
+      "id": "f74a",
+      "Id": "1",
+      "Name": "indu",
+      "Email": "indu@gmail.com",
+      "Password": "indu123",
+      "Address": "Malakpet",
+      "Contact": "7675900426"
+    },
+    {
+      "id": "389d",
+      "Id": "",
+      "Name": "",
+      "Email": "",
+      "Password": "",
+      "Address": "",
+      "Contact": ""
+    },
+    {
+      "id": "62e5",
+      "Id": "",
+      "Name": "",
+      "Email": "",
+      "Password": "",
+      "Address": "",
+      "Contact": ""
+    },
+    {
+      "id": "1513",
+      "Id": "",
+      "Name": "",
+      "Email": "",
+      "Password": "",
+      "Address": "",
+      "Contact": ""
+    },
+    {
+      "id": "54c3",
+      "Id": "",
+      "Name": "",
+      "Email": "",
+      "Password": "",
+      "Address": "",
+      "Contact": ""
+    }
+  ]
+}
